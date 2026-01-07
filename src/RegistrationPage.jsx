@@ -33,7 +33,7 @@ function RegistrationPage () {
 
     return (
         <>
-            {
+            { // כל מה שהיה לנו עד עכשיו מההרצאות הקודמות:
                 errorCode != null &&
                 <>
                     Something went wrong

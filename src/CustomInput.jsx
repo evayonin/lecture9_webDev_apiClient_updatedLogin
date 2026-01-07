@@ -12,7 +12,9 @@ function CustomInput (props) {
                         placeholder={props.placeholder}
                         value={props.value}
                         onChange={props.onChange}
-                        type={props.type ? props.type : "text"}
+                        // מה שהוסיף בהרצאה 9:
+                        type={props.type ? props.type : "text"} // אם מקבל טייפ בפרופס אז שהטייפ יהיה שווה למה שקיבל ואם לא אז זה יהיה אינפוט מסוג טקסט
+                        // שי עשה את זה עבור המקרה שאנחנו מקלידים ססמה במסך של לוגין אז אנחנו לא רוצים שיראו את מה שאנחנו מקלידים אז הוא שולח בפרופס את הטייפ password מבחוץ שיציג את זה כנקודות.
                     />
 
         </span>
